@@ -1,4 +1,7 @@
 
+# 2.1.1 (2026-11-29)
+- Add dark-mode icon and logo variants (`dark_icon.png`, `dark_icon@2x.png`, `dark_logo.png`, `dark_logo@2x.png`) so the brand images remain visible on dark-themed dashboards.
+
 # 2.1.0 (2026-11-27)
 - Changed the name of the integration to "Meross Cloud" to reflect that it is a cloud-based integration, not a local one.
 
